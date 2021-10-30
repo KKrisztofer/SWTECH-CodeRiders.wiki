@@ -23,7 +23,10 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ## Megbízhatóság
 ***
 ## Teljesítmény
-***
+  - Nyitvatartásunk idején ügyfélszolgálatunk elérhető így telefon való hívás esetén rögtön email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
+  - Áteresztőképességünk miatt fél percen (30mp-en) belül megkapjuk az utalt összeget, ezután készítjük is a megrendelést.
+  - Megrendelésünktől számított 45 percen belül teljesítjük a megrendelést 15km-en belül, de ebédidőben (12-14 óráig) ez lehet 90 perc is.
+  - Erőforrásaink alapján megbízhatóak vagyunk, vagyis ha 100 rendelést kapunk 1mp alatt azt is képesek vagyunk rögzíteni.
 ## Támogatottság
 ***
 ## Tervezési korlátozások
