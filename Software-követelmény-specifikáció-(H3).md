@@ -19,7 +19,13 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ## A rendszer funkciói
 ***
 ## Használhatóság
-***
+ 
+  - Rendszerünk letisztult így a rendszer hatékony használatához egy kezdő felhasználónak 2-3 óra, még egy haladó felhasználónak 5-15 percre van szüksége a korszerű használathoz.
+  - Egy átlagos felhasználó a jelenlegi módszerrel egy tevékenységet akár 2-3 perc alatt el tud sajátítani.
+  - Számunkra fontos a hatékony használat, így próbálunk mindent szem előt tartani ami segítség lehet egy kezdő felhasználó számára.
+  - Mindazonáltal, ha valakinek nem sikerül használni a rendszert akkor lehetőség nyílik részt venni egy tréningen, ami 8 órát vesz igénybe 10.000Ft ellenében.
+  - Célunk az, hogy programunk hasonlítson egy-kettő hasonló programhoz, de mi szeretnénk ha több lehetőség lenne valamint azt is, hogy letisztultabb legyen mindenki számára.
+  - Miért minket válasszanak a felhasználók? - Mert nálunk a letisztultabb a felület valamint rengetek új lehetőséget ajánlunk. 
 ## Megbízhatóság
 
   - Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%. Karbantartásunkat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
