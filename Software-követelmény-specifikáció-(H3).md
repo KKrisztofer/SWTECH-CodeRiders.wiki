@@ -21,7 +21,10 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ## Használhatóság
 ***
 ## Megbízhatóság
-***
+
+- Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%. Karbantartásunkat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
+  - Mint mindenhol, ezáltal nálunk is előfordulhatnak esetleges hibák, de ilyen eset 9 havonta történik velünk.
+  - Hiba felbukkanása esetén szakembereink rögtön elkezdik a reparálás, maximum fél órán belül a hiba eltűnik.
 ## Teljesítmény
   - Nyitvatartásunk idején ügyfélszolgálatunk elérhető így telefon való hívás esetén rögtön email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
   - Áteresztőképességünk miatt fél percen (30mp-en) belül megkapjuk az utalt összeget, ezután készítjük is a megrendelést.
