@@ -22,7 +22,7 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ***
 ## Megbízhatóság
 
-- Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%. Karbantartásunkat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
+  - Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%. Karbantartásunkat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
   - Mint mindenhol, ezáltal nálunk is előfordulhatnak esetleges hibák, de ilyen eset 9 havonta történik velünk.
   - Hiba felbukkanása esetén szakembereink rögtön elkezdik a reparálás, maximum fél órán belül a hiba eltűnik.
 ## Teljesítmény
