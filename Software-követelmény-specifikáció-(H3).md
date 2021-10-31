@@ -20,19 +20,19 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ***
 ## Használhatóság
  
-  - Rendszerünk letisztult így a rendszer hatékony használatához egy kezdő felhasználónak 2-3 óra, még egy haladó felhasználónak 5-15 percre van szüksége a korszerű használathoz.
+  - Rendszerünk letisztult, így a rendszer hatékony használatához egy kezdő felhasználónak 2-3 óra, még egy haladó felhasználónak 5-15 percre van szüksége a korszerű használathoz.
   - Egy átlagos felhasználó a jelenlegi módszerrel egy tevékenységet akár 2-3 perc alatt el tud sajátítani.
   - Számunkra fontos a hatékony használat, így próbálunk mindent szem előt tartani ami segítség lehet egy kezdő felhasználó számára.
   - Mindazonáltal, ha valakinek nem sikerül használni a rendszert akkor lehetőség nyílik részt venni egy tréningen, ami 8 órát vesz igénybe 10.000Ft ellenében.
-  - Célunk az, hogy programunk hasonlítson egy-kettő hasonló programhoz, de mi szeretnénk ha több lehetőség lenne valamint azt is, hogy letisztultabb legyen mindenki számára.
-  - Miért minket válasszanak a felhasználók? - Mert nálunk a letisztultabb a felület valamint rengetek új lehetőséget ajánlunk. 
+  - Célunk az, hogy programunk hasonlítson a többi hasonló alkalmazáshoz, de mi szeretnénk ha több lehetőség is lenne benne, valamint azt is, hogy letisztultabb legyen mindenki számára.
+  - Miért minket válasszanak a felhasználók? - Mert nálunk a letisztultabb a felület, valamint rengetek új lehetőséget ajánlunk. 
 ## Megbízhatóság
 
-  - Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%. Karbantartásunkat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
-  - Mint mindenhol, ezáltal nálunk is előfordulhatnak esetleges hibák, de ilyen eset 9 havonta történik velünk.
+  - Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%.  A karbantartásokat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
+  - Mint mindenhol, ezáltal nálunk is előfordulhatnak esetleges hibák, de ilyen eset legrosszabb esetben is csupán 9 havonta történik velünk.
   - Hiba felbukkanása esetén szakembereink rögtön elkezdik a reparálás, maximum fél órán belül a hiba eltűnik.
 ## Teljesítmény
-  - Nyitvatartásunk idején ügyfélszolgálatunk elérhető így telefon való hívás esetén rögtön email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
+  - Nyitvatartásunk idején ügyfélszolgálatunk elérhető, így telefonon való hívás esetén rögtön, míg email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
   - Áteresztőképességünk miatt fél percen (30mp-en) belül megkapjuk az utalt összeget, ezután készítjük is a megrendelést.
   - Megrendelésünktől számított 45 percen belül teljesítjük a megrendelést 15km-en belül, de ebédidőben (12-14 óráig) ez lehet 90 perc is.
   - Erőforrásaink alapján megbízhatóak vagyunk, vagyis ha 100 rendelést kapunk 1mp alatt azt is képesek vagyunk rögzíteni.
