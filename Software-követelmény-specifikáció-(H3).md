@@ -33,9 +33,10 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
   - Hiba felbukkanása esetén szakembereink rögtön elkezdik a reparálás, maximum fél órán belül a hiba eltűnik.
 ## Teljesítmény
   - Nyitvatartásunk idején ügyfélszolgálatunk elérhető, így telefonon való hívás esetén rögtön, míg email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
-  - Áteresztőképességünk miatt fél percen (30mp-en) belül megkapjuk az utalt összeget, ezután készítjük is a megrendelést.
-  - Megrendelésünktől számított 45 percen belül teljesítjük a megrendelést 15km-en belül, de ebédidőben (12-14 óráig) ez lehet 90 perc is.
-  - Erőforrásaink alapján megbízhatóak vagyunk, vagyis ha 100 rendelést kapunk 1mp alatt azt is képesek vagyunk rögzíteni.
+  - Rendelésleadás és sikeres fizetés után hozzá is látunk az alkalmazáscsomag készítéséhez, ami a [a rendelővel előre megbeszélt](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/Software-k%C3%B6vetelm%C3%A9ny-specifik%C3%A1ci%C3%B3-(H3)#v%C3%A1laszt%C3%A1s-alapj%C3%A1n-alkalmazott-szabv%C3%A1nyok-optional-standards) időn belül készül el.
+  - Megrendeléstől számított pár órán belül elkezdjük a konfigurálást és a további konzultációkat a rendelővel. Törekszünk a minél pontosabb, és gyorsabb munkára, ezért egyszerre látunk hozzá az alkalmazáscsomag készítésének, és beszéljük meg a keretrendszer további funkcióit a rendelővel.
+  - Erőforrásaink alapján megbízhatóak vagyunk, a rendszerünk elbír több cég állandó működését még akkor is, ha a cégeknél állandóak a rendelések.
+
 ## Támogatottság
 ***
 ## Tervezési korlátozások
@@ -62,7 +63,7 @@ A program fejlesztése során be kell, hogy tartsunk egy-pár fontos **előírá
 
 ### Választás alapján alkalmazott szabványok (Optional Standards):
 
-  - Fejlesztés során a fejlesztői csapat kizárlólag fejlesztésre szánt alkalmazásokkal fogja felépíteni az alkalmazáscsomagot. Csapatunk törekszik lehetőleg a legtöbb eszközre való optimalizálásra.
+  - Fejlesztés során a fejlesztői csapat kizárólag fejlesztésre szánt alkalmazásokkal fogja felépíteni az alkalmazáscsomagot. Csapatunk törekszik lehetőleg a legtöbb eszközre való optimalizálásra.
   - Törekszünk a rendelő és a csapatunk által előre megbeszélt és kitűzött, fejlesztésre és tesztelésre szánt határidő betartására. Ha ez mégsem sikerül, a rendelőt időben értesítjük, és a határidő újabb megbeszélését kérjük.
 
 
