@@ -16,7 +16,45 @@ A futárok mobil applikáción keresztül kapják az értesítést, ha készüln
 A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A raktár állapotát a mobil applikáción is lehet követni. Különböző beállítást lehet elvégezni e-funkción belül. Be lehet állítani hogy figyelemfelhívó értesítést küldjön, ha egyes termékek kezdenek elfogyni. A raktárban nyilvántartott termékekből bevásárlólistát lehet létrehozni checklist formájában. A termékek külön kategóriába tartoznak, két nagy kategória van, a viszonteladói és az alapanyag. Az alapanyagokból egy külön terméket lehet összeállítani, ami azért fontos, mert a rendszer ismerni fogja, hogy miből mennyit tartalmaz. Tehát ha eladásra kerül egy olyan termék, amit a szakács készít el, akkor is helyesen fogja annak az összetevőit levonni a nyilvántartásból.
 
 ***
-## A rendszer funkciói
+## A rendszer funkciói:
+
+A rendszeren belül különböző jogosultsági szintek vannak és mindenki a saját jogosultságának megfelelő funkciókat éri el. Vannak előre definiált jogosultsági szintek, azonban a vendéglátóipari egység tulajdonosa(a rendszerünk előfizetője) képes több rangot létrehozni, illetve a meglévők jogosultságainak módosítására. Az előre definiált jogosultsági szintek a következők: Tulajdonos, Alkalmazott, Szakács, Futár.
+A tulajdonos az összes funkcióhoz hozzáfér. A többi jogosultsági szinttel rendelkező alkalmazottak a munkájuk megfelelő elvégzését szolgáló funkciókat érik el. A következőkben részletezzük a funkciókat, a végén zárójelben jelezve, hogy alapértelmezetten melyik szint fér hozzá.
+
+### Áruk rögzítése(étlap, itallap):
+
+Különböző kategóriákat, azokon belül alkategóriákat lehet létrehozni. Mi előre definiálunk két fő kategóriát, „étlap” és „itallap”. Mindkettőnek van két-két alkategóriája, „saját” és „viszonteladói”. Az ital- és étlap magától értetődő, az alkategóriákra pedig amiatt van szükség, hogy a rendszer tudja hogy az adott terméket az ott dolgozók készítik el, vagy egy kész termék kerül eladásra. Amennyiben a tulajdonos létrehoz egy terméket viszonteladói kategóriában, meg kell adnia a termék nevét, az árát és a mértékegységét, hogy a rendszer tudja miben mérik. (db,kg,l) Ha egy saját terméket szeretne rögzíteni, előszőr az „Alapanyagok” menüpont alatt létre kell hoznia egyesével az összetevőit. Az összetevő létrehozásakor csak a nevét és a mértékegységét kell megadnia. Saját termék létrehozásakor, egy listában felsorolja a rendszer a már létrehozott összetevőket, amik közül ki kell választania, miből áll a termék, illetve hogy miből mennyit tartalmaz. Az összetevők használata opcionális, csak akkor van rá szükség, ha a vendéglátóipari egység alkalmazni szeretné a rendszer raktár logisztikai funkcióját. (Tulajdonos)
+
+### Raktár logisztika:
+
+A keretrendszerünk a „Raktár” menüpontban felsorolja az összes viszonteladói terméket és az összes alapanyagot, illetve azoknak a nyilvántartásban lévő mennyiségét. Az összes raktárban nyilvántartott elemhez beállítható egy úgynevezett minimál érték. Ha a mennyisége ezen érték alá csökken, a rendszer értesítést küld azon alkalmazottnak, aki a beszerzést intézi. (opcionálisan kiosztható munkakör bármelyik jogosultsági szintre) A saját áruk rögzítésénél meg kellett adni az összetevőket és azok mennyiségeit, ebből adódóan egy esetleges eladásnál a rendszer pontosan tudja mit és mennyit kell levonni a raktár nyilvántartásból. A rendszer az eladási statisztikák alapján próbál előrejelzést számolni. Elemzi akár egy évre visszamenőleg is az adatokat és megbecsüli, hogy mikor, miből, mennyi fog fogyni várhatóan. A „Bevásárlólista” almenüpontban a rendszer checklist formájában felsorolja a már fogyóban lévő termékeket, alapanyagokat és mellé írja a statisztikák alapján becsült, javasolt mennyiségeket, miből mennyit kell beszerezni. Természetesen ezek gond nélkül módosíthatóak, a lista bővíthető. A listában kijelölt elemeket csak akkor adja hozzá a raktár nyilvántartáshoz, ha a mobil applikációban rögzíti, hogy a vásárolt termékek a raktárba kerültek. (Bárki láthatja, feltölteni csak a tulajdonos tudja, illetve akinek jogosultságot ad rá)
+
+### Rendelés felvétel:
+
+A rendelés leadását a vendégek általában három féle módon tehetik meg. Telefonhíváson keresztül, online a weboldalon vagy személyesen a vendéglátóipari egység fizikai helyén.
+
+Amennyiben ez személyesen történik, kétféle rögzítés jöhet szóba, az alkalmazott által a pult mögött az asztali alkalmazásunkon keresztül, vagy rögzítheti a rendelést a pincér egy tablet vagy telefon segítségével a mobil applikációnkon keresztül. Az asztali és mobilapplikáció rendelésfelvétel funkciója teljes mértékben megegyezik. A „Rendelésfelvétel” menüpont alapértelmezetten személyes rendelésre van beállítva, szóval csak a vendég által igényelt termékeket kell áthelyezni a „kosár” listába. A termékekre szövegesen is rá lehet keresni. A kosárban lévő termékek mellett megjelenik egy plusz(+) és egy mínusz(-) gomb is, amivel a mennyiséget lehet változtatni. A saját termékek mellett a kosárban megjelenik egy „módosítás” gomb is, amivel az összetevőket lehet eltávolítani. Erre azért van szükség, hogy a raktár mögött álló rendszer akkor is jól számoljon, ha a vendégnek különleges kívánságai vannak a rendelt termék irányába. A rendszer automatikusan számolja a végösszeget. A fizetés menüpontra kattintva a rendszer megkérdezi a fizetés módját. Készpénzes fizetés esetén meg kell adni hogy mennyit fizetett a vendég, alkalmazásunk dinamikusan a beírás pillanatában jelzi az alkalmazott számára a visszajáró összegét. Fizetés után automatikusan nyomtat blokkot.
+
+A telefonhíváson keresztüli rendelés nem sokban tér el a személyes rendeléstől. A rendelésfelvétel elején egy jelölőnégyzetben jelzi a rendszernek az alkalmazott, hogy egy házhozszállítást igénylő rendelést fog rögzíteni. Ekkor az űrlap kiegészül és a rendszer kérni fogja még a vendég nevét, címét, telefonszámát. Ha a vendég rendelt már korábban, elég egy keresőmezőben a nevére rákeresni és az alkalmazás beilleszt minden adatot a megfelelő helyre. Ekkor ajánlott a cím visszamondása, a megfelelő személy validálása érdekében. A rendelés rögzítése előtt a rendszer számol egy várható szállítási időt a futárok és szakácsok statisztikai adatait felhasználva.
+(Tulajdonos, Alkalmazott)
+
+Online felületen a weboldalon is ugyanígy történik a rendelés, csak egy kicsit más a felület. Illetve az online felületen lehetőség van bankkártyás fizetésre. A rendszer itt is tájékoztat a várható szállítási időről a rendelés leadása előtt.
+
+
+### Futárszolgálat:
+
+Egy házhozszállítást igénylő rendelés rögzítése pillanatában a rendszer értesítést küld a futárnak a telefonjára, ami a rendelés azonosítót és a címet tartalmazza. A futárnak lehetősége van egy kattintással a navigáció igénybevételére. Amennyiben több futár van, a rendszer optimálisan osztja ki a rendeléseket. Ellenőrzi a címeket és úgy osztja ki a futárok között, hogy a leggyorsabban kézbesíteni lehessen a rendeléseket. Mindegyik futárról a rendszer külön-külön adatokat gyűjt, ez alapján fogja tudni kiszámolni egy-egy rendelésnél a várható szállítási időt, ugyanis a rendelés pillanatában tudja majd, hogy melyik futárnak fogja kiosztani az adott megrendelést. A rendelés rögzítésétől elindul egy stopperóra ami akkor áll meg, ha a futár megnyomja a „Kézbesítve” gombot a telefonján.
+(Futár)
+
+### Rendelés kijelző:
+
+A konyhában egy nagyobb kijelzőn megjelennek a rendelések egy hangjelzés kíséretében, a szakácsok figyelmét felkeltve. Ha az adott rendelés ki lett adva a pincér által, a pincér az alkalmazáson belül jelzi a rendszernek, ha házhozszállításos a rendelés, a futár jelzi hogy elindult vele, így fog eltűnni a konyhai kijelzőről.
+
+### Visszakövetés:
+
+A rendszer eltárol minden adatot, amit a tulajdonos tud böngészni.
+> _Példa: Ha egy panasz érkezik a vendég felől, vissza lehet követni akár évekre visszamenőleg, hogy melyik pincér vette fel a rendelést, melyik szakács készítette el, esetleg melyik futár kézbesítette._
+
 ***
 ## Használhatóság
  
