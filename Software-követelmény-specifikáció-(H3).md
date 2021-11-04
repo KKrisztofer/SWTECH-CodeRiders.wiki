@@ -25,25 +25,35 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
   - Számunkra fontos a hatékony használat, így próbálunk mindent szem előt tartani ami segítség lehet egy kezdő felhasználó számára.
   - Mindazonáltal, ha valakinek nem sikerül használni a rendszert akkor lehetőség nyílik részt venni egy tréningen, ami 8 órát vesz igénybe 10.000Ft ellenében.
   - Célunk az, hogy programunk hasonlítson a többi hasonló alkalmazáshoz, de mi szeretnénk ha több lehetőség is lenne benne, valamint azt is, hogy letisztultabb legyen mindenki számára.
-  - Miért minket válasszanak a felhasználók? - Mert nálunk a letisztultabb a felület, valamint rengetek új lehetőséget ajánlunk. 
+  - Miért minket válasszanak a felhasználók? - Mert nálunk a letisztultabb a felület, valamint rengetek új lehetőséget ajánlunk.
+*** 
 ## Megbízhatóság
 
   - Nyitvatartásunk folyamán 100%-ban rendelkezésre áll rendszerünk, ebédidőben bizonyos időszakokban a rendelkezésre állásunk 90%.  A karbantartásokat éjszaka szoktuk intézni, ezzel elkerülve az esetleges kellemetlenségeket.
   - Mint mindenhol, ezáltal nálunk is előfordulhatnak esetleges hibák, de legrosszabb esetben is ilyen csupán 9 havonta történik velünk.
   - Hiba felbukkanása esetén szakembereink rögtön elkezdik a reparálás, maximum fél órán belül a hiba eltűnik.
+***
 ## Teljesítmény
+
   - Legtöbb munkanapon ügyfélszolgálatunk elérhető, így telefonon való hívás esetén rögtön, míg email-ben feltett kérdéseikre fél órán belül adunk választ minden kedves ügyfelünknek.
   - Rendelésleadás és sikeres fizetés után hozzá is látunk az alkalmazáscsomag készítéséhez, ami a [a rendelővel előre megbeszélt](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/Software-k%C3%B6vetelm%C3%A9ny-specifik%C3%A1ci%C3%B3-(H3)#v%C3%A1laszt%C3%A1s-alapj%C3%A1n-alkalmazott-szabv%C3%A1nyok-optional-standards) időn belül készül el.
   - Megrendeléstől számított pár órán belül elkezdjük a konfigurálást és a további konzultációkat a rendelővel. Törekszünk a minél pontosabb, és gyorsabb munkára, ezért egyszerre látunk hozzá az alkalmazáscsomag készítéséhez, és beszéljük meg a keretrendszer további funkcióit a rendelővel.
   - Erőforrásaink alapján megbízhatóak vagyunk, a rendszerünk elbír több cég állandó működését még akkor is, ha a azoknál állandóak a rendelések.
-
+***
 ## Támogatottság
 ***
 ## Tervezési korlátozások
 ***
 ## On-line dokumentáció és Help rendszer
+
+  - Az asztali és mobilalkalmazáshoz adott [telepítő csomagban](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/H2#installáció) szerepel a használati útmutató. A weboldalak használatához pedig nincs szükség online segítségre/útmutatóra, az egyszerű, felhasználóbarát felületük miatt.
+  - Ha mégis lenne felmerülő kérdése az ügyfélnek, akkor azt az [ügyfélszolgálatunkon](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/H2#installáció) (telefonon vagy emailben) fel tudja tenni, valamint ugyanitt tudják ügyfeleink jelezni igényüket a [tréningre](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/Software-követelmény-specifikáció-(H3)#használhatóság).
 ***
 ## Felhasznált kész komponensek
+
+  - Az asztali alkalmazás értesítését (új rendelés esetén) **_ingyeneses felhasználható_** [hang](https://pixabay.com/sound-effects/) jelzi.
+    - Teljesen ingyenes a kereskedelmi használat is, még a tulajdonos megnevezése, forrás megjelölése [sem szükséges](https://pixabay.com/service/license/). 
+  - Egy **_nyílt forráskódú_** [mobilalkalmazást](https://github.com/obolsh/android-gps-navigator) használunk fel a futároknak fejlesztett applikációban.
 ***
 ## Interfészek
 ### Felhasználói interfészek
