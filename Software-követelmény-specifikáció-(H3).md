@@ -81,6 +81,12 @@ A rendszer eltárol minden adatot, amit a tulajdonos tud böngészni.
 ## Támogatottság
 ***
 ## Tervezési korlátozások
+
+A keretrendszert úgy tervezzük és alakítjük ki, hogy a mi, és a rendelő szervezet együttes konzultálásával létrehozott előírásoknak, korlátozásoknak megfeleljen. Természetesen nem lehet minden korlátozás ugyanaz az összes rendelésnél, mivel minden rendelőnek különfélék lehetnek az igényeik. Ezért ide csak az általánosságba vett előírásokat és korlátozásokat vehetjük figyelembe.
+
+  - **Programozási nyelv és fejlesztőeszközök**: Általában a [H1](https://github.com/KKrisztofer/SWTECH-CodeRiders/wiki/H1)-ben említett programozási nyelveket és eszközöket szoktuk használni, ám előfordul, hogy a rendelőnek olyan igényei is lehetnek, hogy emiatt kénytelenek vagyunk más eszközöket és programozási nyelveket használni. Legtöbb esetben ezek az eszközök csak kis mértékben térhetnek el az eredeti szoftverektől, ám szoktak lenni olyan helyzetek, vagy rendelői igények, hogy egy teljesen más alkalmazáscsomagokat kell használnunk, amiket kevésbé, vagy egyáltalán nem ismerünk.
+  - **Felhasznált elemek és módszertanok**: Igyekszünk a keretrendszerben egységes komponenseket használni, hogy egyszerre egy egységes és könnyen kezelhető felületet használjanak a felhasználók és időt takarítsunk meg, ugyanis minden szervezethez külön, nem univerzális alkalmazáscsomagot készíteni nagyon időigényes. Természetesen, mivel a rendelőknek személyre szabott igényeik vannak a keretrendszerrel kapcsolatban, ahhoz igazítjuk a fejlesztést.
+
 ***
 ## On-line dokumentáció és Help rendszer
 
