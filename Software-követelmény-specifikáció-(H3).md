@@ -1,5 +1,4 @@
 # Software követelmény specifikáció
-## Bevezetés
 ***
 ## Áttekintés
 
