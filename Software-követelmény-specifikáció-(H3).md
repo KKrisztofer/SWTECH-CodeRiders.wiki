@@ -101,18 +101,23 @@ A keretrendszert úgy tervezzük és alakítjük ki, hogy a mi, és a rendelő s
 ## Use-Case diagramok
 ### Bejelentkezés
 ![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/bejelentkezes.png)
+
 [Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/bejelentkezes.png)
 ### Rendelés felvétele
 ![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/rendeles_felvetele.png)
+
 [Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/rendeles_felvetele.png)
 ### Termékek rögzítése
 ![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/termekek_rogzitese.png)
+
 [Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/termekek_rogzitese.png)
 ### Raktár feltöltése
 ![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/raktar_feltoltese.png)
+
 [Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/raktar_feltoltese.png)
 ### Futárok értesítése
 ![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/futarok_ertesitese.png)
+
 [Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/futarok_ertesitese.png)
 ***
 ## Alkalmazott szabványok
