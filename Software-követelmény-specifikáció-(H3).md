@@ -99,26 +99,421 @@ A keretrendszert úgy tervezzük és alakítjük ki, hogy a mi, és a rendelő s
   - Egy **_nyílt forráskódú_** [mobilalkalmazást](https://github.com/obolsh/android-gps-navigator) használunk fel a futároknak fejlesztett applikációban.
 ***
 ## Use-Case diagramok
-### Bejelentkezés
-![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/bejelentkezes.png)
+![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/coderiders_usecase.png)
+[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/coderiders_usecase.png)
+***
+## Felhasználó (aktor)
+Olyan regisztrált felhasználó, akinek még nem osztottak ki semmilyen jogosultságot, azonban a saját profiljának alapvető funkcióit(profilbeállítások) eléri és a vendéglátóipari egység nyilvános információinak megtekintésére jogosult.
+## Pincér (aktor)
+Mindenre jogosult, amire a felhsználó. Ezen felül tud rendelést rögzíteni és fizetést kezdeményezni.
+## Alkalmazott (aktor)
+A pincér aktorból származtatva, tehát mindenre jogosult, amire a pincér és tudja a raktár nyilvántartást módosítani.
+## Tulajdonos (aktor)
+A vendéglátóipari egység tulajdonosa kapja ennek az aktornak megfelelő jogosultságot. A legnagyobb kiterjedéssel rendelkező jogosultság a használók között. Mindenre jogosult. Új felhasználó regisztrálására is csak a Tulajdonos képes.
+## Szakács (aktor)
+Mindenre jogosult, amire a felhasználó. Ezen felül a feladata a rendelések elkészítése.
+## Futár (aktor)
+Mindenre jogosult, amire a felhasználó. Ezen felül a feladata a rendelések kiszállítása.
+***
+## Alapanyagok kezelése (use case)
+Alapanyagokkal való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
 
-[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/bejelentkezes.png)
-### Rendelés felvétele
-![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/rendeles_felvetele.png)
+## Alapanyagok kilistázása (use case)
+A rendszerben rögzített alapanyagok adatainak megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
 
-[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/rendeles_felvetele.png)
-### Termékek rögzítése
-![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/termekek_rogzitese.png)
+## Alapanyag rögzítése (use case)
+A rendszerbe az alapanyag adatainak a felvitele.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az alapanyagok adatait, bővül.
+- __Szokásos működés (Main Flow):__ Az alapanyag adatainak megadása. (űrlap kitöltése)
+- __Alternatív esetek (Alternate Flows):__ Az alapanyag már szerepel az adatbázisban. (elnevezés egyezése)
+- __Kivételes esetek:__ Számítástechnikai problémák.
 
-[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/termekek_rogzitese.png)
-### Raktár feltöltése
-![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/raktar_feltoltese.png)
+## Alapanyag módosítása (use case)
+A rendszerben szereplő egyes alapanyagok adatainak módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az alapanyagok adatait, módosul.
+- __Szokásos működés (Main Flow):__ Az alapanyag adatainak módosítása. (űrlap módosítása)
+- __Alternatív esetek (Alternate Flows):__ Az új elnevezés már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
 
-[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/raktar_feltoltese.png)
-### Futárok értesítése
-![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/futarok_ertesitese.png)
+## Alapanyag törlése (use case)
+A rendszerben szereplő egyes alapanyagok törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az alapanyagok adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt alapanyag(ok) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
 
-[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/UseCase/futarok_ertesitese.png)
+## Termékek kezelése (use case)
+Termékekkel való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Termékek kilistázása (use case)
+A rendszerben rögzített termékek adatainak megjelenítése.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni. Legalább egy rögzített termék.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Termék rögzítése (use case)
+A termék rögzítés lehetőségeinek összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, bővül.
+- __Szokásos működés (Main Flow):__ Az termék adatainak megadása. (űrlap kitöltése)
+- __Alternatív esetek (Alternate Flows):__ Az termék már szerepel az adatbázisban. (elnevezés egyezése)
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Viszonteladói termék rögzítése (use case)
+A rendszerbe a viszonteladói termék adatainak felvitele.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, bővül.
+- __Szokásos működés (Main Flow):__ Az termék adatainak megadása. (űrlap kitöltése)
+- __Alternatív esetek (Alternate Flows):__ Az termék már szerepel az adatbázisban. (elnevezés egyezése)
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Saját termék rögzítése (use case)
+A rendszerbe a saját termék adatainak felvitele.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, bővül.
+- __Szokásos működés (Main Flow):__ Az termék adatainak megadása(űrlap kitöltése), tartalmazott alapanyagok kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ Az termék már szerepel az adatbázisban. (elnevezés egyezése)
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Termék módosítása (use case)
+A rendszerben szereplő egyes termékek adatainak módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített termék.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, módosul.
+- __Szokásos működés (Main Flow):__ Az termék adatainak, összetevőinek módosítása. (űrlap módosítása)
+- __Alternatív esetek (Alternate Flows):__ Az új elnevezés már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Termék törlése (use case)
+A rendszerben szereplő egyes termékek törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített termék.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt termék(ek) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Menük kezelése (use case)
+Menükkel való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Menük kilistázása (use case)
+A rendszerben rögzített menük adatainak megjelenítése.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni. Legalább egy rögzített menü.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Menü rögzítése (use case)
+A rendszerbe a menü adatainak felvitele.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített termék.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az termékek adatait, bővül.
+- __Szokásos működés (Main Flow):__ Az termék adatainak megadása(űrlap kitöltése), tartalmazott termékek kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ Az termék már szerepel az adatbázisban. (elnevezés egyezése)
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Menü módosítása (use case)
+A rendszerben szereplő egyes menük adatainak módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített menü.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a menük adatait, módosul.
+- __Szokásos működés (Main Flow):__ Az menü adatainak, összetevőinek módosítása. (űrlap módosítása)
+- __Alternatív esetek (Alternate Flows):__ Az új elnevezés már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Menü törlése (use case)
+A rendszerben szereplő egyes menük törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített menü.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja az menük adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt menü(k) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Jogosultságok kezelése (use case)
+Jogosultságokkal való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Jogosultsági szintek kilistázása (use case)
+A rendszerben rögzített jogosultsági szintek megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Új jogosultsági szint létrehozása (use case)
+Az előre definiált jogosultsági szinteken felül új szint létrehozása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ Több jogosultság lesz elérhető.
+- __Szokásos működés (Main Flow):__ Azon funkciók kiválasztása, melyeket a létrehozott jogosultsági szinthez társítunk.
+- __Alternatív esetek (Alternate Flows):__ Az új jogogultsági szint elnevezése egyezik egy, már tárolt szint elnevezésével.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Jogosultsági szintek módosítása (use case)
+A rendszerben szereplő egyes jogpsultsági szintek adatainak módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a jogosultsági szintek adatait, módosul.
+- __Szokásos működés (Main Flow):__ Az jogosultsági szint nevének/funkcióinak módosítása.
+- __Alternatív esetek (Alternate Flows):__ Az új elnevezés már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Jogosultsági szintek törlése (use case)
+A rendszerben szereplő egyes jogpsultsági szintek törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. A jogpsultsági szint nem előre definiált és nincs hozzárendelve felhasználóhoz.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a jogosultsági szintek adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt jogosultsági szint(ek) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Napló megtekintése (use case)
+A rendszer által vezetett napló megtekintése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Felhasználók kezelése (use case)
+Felhasználók adataival való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Felhasználók kilistázása (use case)
+A rendszerben rögzített felhasználók adatainak megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Felhasználó jogosultságának módosítása (use case)
+A rendszerben rögzített felhasználó jogosultsági szintjének módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a felhasználók adatait, módosul.
+- __Szokásos működés (Main Flow):__ Az új jogosultsági szint kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Új felhasználó regisztrálása (use case)
+Új felhasználó adatainak felvitele a rendszerbe.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ Az új felhasználó szükséges adatainak ismerete szükséges.
+- __Szokásos működés (Main Flow):__ Az új felhasználó teljes neve és email címe megadása.
+- __Alternatív esetek (Alternate Flows):__ Az email cím már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Felhasználó törlése(use case)
+A rendszerben szereplő egyes felhasználók törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy regisztrált felhasználó(A műveletet végzőn kívül).
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a felhasználók adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt felhasználó(k) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Raktár kezelése (use case)
+Raktárral való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Nyilvántartás kilistázása (use case)
+A rendszerben rögzített termékek és alapanyagok mennyiségeinek megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag/viszonteladói termék.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Nyilvántartás módosítása (use case)
+A rendszerben szereplő egyes termékek/alapanyagok mennyiségeinek módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített alapanyag/viszonteladói termék.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a nyilvántartást, módosul.
+- __Szokásos működés (Main Flow):__ A kiválaszott elem mennyiségének megváltoztatása.
+- __Alternatív esetek (Alternate Flows):__ Nem valós szám megadása.
+- __Kivételes esetek:__ Számítástechnikai problémák. 
+
+## Rendelés kezelése (use case)
+Rendeléssel való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Rendelések kilistázása (use case)
+A rendszerben rögzített rendelések adatainak megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített rendelés.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Rendelés rögzítése (use case)
+A rendszerbe a rendelés adatainak felvitele.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, bővül.
+- __Szokásos működés (Main Flow):__ A vendég adatainak megadása(űrlap kitöltése), rendelt termékek/menük kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ Az kért termék a nyilvántartás szerint elfogyott. (Természetesen felülírható)
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Rendelés módosítása (use case)
+A rendszerben rögzített rendelések módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. A rendelés még nem teljesített.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, módosul.
+- __Szokásos működés (Main Flow):__ A rendelés adatainak, rendelt termékek/menük módosítása. (űrlap módosítása)
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Rendelés törlése (use case)
+A rendszerben rögzített rendelés törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. A rendelés még nem teljesített.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt rendelés kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Fizetés kezdeményezése (use case)
+A rendelés kifizetésének kezdeményezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, módosul.
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ A fizetés már korábban megtörtént.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Készpénzes fizetés (use case)
+A rendelés fizetése készpénzzel.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Bankkártyás fizetés (use case)
+A rendelés fizetése bankkártyával.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Profil beállítások módosítása (use case)
+Saját profil beállításainak megváltoztatása.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Email megváltoztatása (use case)
+Felhasználói email cím megváltoztatása.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni.
+- __Postkondíciók:__ Hitelesítő email küldése az új címre. Ameddig nincs megerősítve az email cím, addig a jogosultság átkerül felhasználóra és nem osztható ki jogosultság rá.
+- __Szokásos működés (Main Flow):__ Új email cím megadása.
+- __Alternatív esetek (Alternate Flows):__ A megadott email cím nem felel meg a mintának vagy már szerepel az adatbázisban.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Jelszó megváltoztatása (use case)
+Felhasználói jelszó megváltoztatása.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni.
+- __Postkondíciók:__ A titkosított jelszó megváltozik a rendszerben.
+- __Szokásos működés (Main Flow):__ Új jelszó megadása.
+- __Alternatív esetek (Alternate Flows):__ A két mezőben megadott jelszó nem egyezik meg.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## "Kész" visszajelzése(use case)
+Egy rendelés előállítása után, ennek jelzése a rendszer számára.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített. A rendelés tartalmaz saját terméket.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, módosul.
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Google maps-re átirányítás (use case)
+A rendelés kiszállításának útvonalát a google maps segíti meghatározni.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített. A rendelés házhozszállítást igényel.
+- __Postkondíciók:__ Átirányítás a google maps-re.
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ Google szolgáltatás nem elérhető.
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## "Kézbesítve" visszajelzése (use case)
+Egy rendelés kiszállítása után, ennek jelzése a rendszer számára.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Az adott rendelés még nem teljesített. A rendelés házhozszállítást igényel.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a rendelések adatait, módosul.
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+ASDASDASD
+## Vendégek kezelése (use case)
+Vendégek adataival való műveletvégzések összefoglaló elnevezése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Vendégek adatainak kilistázása (use case)
+A rendszerben rögzített vendégek adatainak megjelenítése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített vendég.
+- __Postkondíciók:__ -
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Vendég adatainak módosítása (use case)
+A rendszerben szereplő egyes vendég adatainak módosítása.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített vendég.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a vendégek adatait, módosul.
+- __Szokásos működés (Main Flow):__ A vendég adatainak módosítása. (űrlap módosítása)
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Vendég törlése (use case)
+A rendszerben szereplő egyes vendégek törlése.
+- __Prekondíciók:__ A megfelelő jogosultság tulajdonában kell állni. Legalább egy rögzített vendég.
+- __Postkondíciók:__ A rendszer azon része, ami tárolja a vendégek adatait, módosul.
+- __Szokásos működés (Main Flow):__ A törölni kívánt vendég(ek) kiválasztása.
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
+
+## Kijelentkezés (use case)
+A felhasználói fiókból való kijelentkezés.
+- __Prekondíciók:__ Regisztrált felhasználónak kell lenni.
+- __Postkondíciók:__ Átirányítás a login képernyőre.
+- __Szokásos működés (Main Flow):__ -
+- __Alternatív esetek (Alternate Flows):__ -
+- __Kivételes esetek:__ Számítástechnikai problémák.
 ***
 ## Alkalmazott szabványok
 
