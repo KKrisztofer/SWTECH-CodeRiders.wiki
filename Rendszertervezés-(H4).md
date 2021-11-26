@@ -117,7 +117,7 @@
 - rendelesID: A rendelést azonosítja. [ FOREIGN_KEY ]
 - futarID: A futárt azonosítja, aki kiszállítja a rendelést. [ FOREIGN_KEY ]
 - kezbesitveDatum: A rendelés kézbesítésének ideje. [ DATETIME ]
-
+***
 ```
 CREATE TABLE Jogosultsagok
 (
