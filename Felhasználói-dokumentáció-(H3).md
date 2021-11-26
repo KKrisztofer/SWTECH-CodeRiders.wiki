@@ -34,7 +34,9 @@ A bal oldali menüben kattintson a 'Jogosultságok kezelése' menüpontra. A fel
 A bal oldali menüben kattintson a 'Jogosultságok kezelése' menüpontra. A felsoroltak között keresse meg azt a jogosultságot, amit törölni szeretne, majd az annak megfelelő 'Törlés' gombra kattintson. A rendszer megerősítést kér, kattintson ismételten a 'Törlés' gombra.
 >_Megjegyzés: Nem tud olyan jogosultsági szintet törölni, ami ki van osztva felhasználóra. Ez a funkció csak a 'tulajdonos' jogosultság tulajdonában érhető el._
 ## Alapanyag rögzítése
-A bal oldali menüben kattintson a 'Alapanyagok kezelése' menüpontra, aztán az 'Új alapanyag rögzítése' gombra. Írja be az alapanyag elnevezését és a legördülő listában válassza ki annak mértékegységét, majd kattintson a 'Rögzítés' gombra.
+A bal oldali menüben kattintson a 'Alapanyagok kezelése' menüpontra, aztán az 'Új alapanyag rögzítése' gombra. Írja be az alapanyag elnevezését, a legördülő listában válassza ki annak mértékegységét és adja meg a minimum értékét(opcionális), majd kattintson a 'Rögzítés' gombra.
+>Minimum érték: Ha a raktár nyilvántartás ezen érték alá csökken, a rendszer értesítést küld.
+
 >_Megjegyzés: Ez a funkció csak a 'tulajdonos' jogosultság tulajdonában érhető el._
 ## Alapanyag módosítása
 A bal oldali menüben kattintson a 'Alapanyagok kezelése' menüpontra. A felsoroltak közül keresse meg a módosítani kívánt alapanyagot, majd kattintson az ennek megfelelő 'Módosítás' gombra. Végezze el a módosítást, majd kattintson a 'Rögzítés' gombra.
@@ -46,7 +48,9 @@ A bal oldali menüben kattintson a 'Alapanyagok kezelése' menüpontra. A felsor
 A bal oldali menüben kattintson a 'Termékek kezelése' menüpontra, aztán az 'Új termék rögzítése' gombra. Írja be a termék elnevezését, árát és válassza ki a legördülő menüből a 'saját' opciót. A felsoroltak alapanyagok közül válassza ki azokat, amelyeket tartalmazza a termék. Az alapanyagok mellett lévő mezőbe írja be azt a mennyiséget, amennyit tartalmaz az adott termék. Kattintson a 'Rögzítés' gombra.
 >_Megjegyzés: Ez a funkció csak a 'tulajdonos' jogosultság tulajdonában érhető el._
 ## Viszonteladói termék rögzítése
-A bal oldali menüben kattintson a 'Termékek kezelése' menüpontra, aztán az 'Új termék rögzítése' gombra. Írja be a termék elnevezését, árát és válassza ki a legördülő menüből a 'viszonteladói' opciót. Kattintson a 'Rögzítés' gombra.
+A bal oldali menüben kattintson a 'Termékek kezelése' menüpontra, aztán az 'Új termék rögzítése' gombra. Írja be a termék elnevezését, árát, adja meg a minimum értékét(opcionális) és válassza ki a legördülő menüből a 'viszonteladói' opciót. Kattintson a 'Rögzítés' gombra.
+>Minimum érték: Ha a raktár nyilvántartás ezen érték alá csökken, a rendszer értesítést küld.
+
 >_Megjegyzés: Ez a funkció csak a 'tulajdonos' jogosultság tulajdonában érhető el._
 ## Termék módosítása
 A bal oldali menüben kattintson a 'Termékek kezelése' menüpontra. A felsoroltak közül keresse meg a módosítani kívánt terméket, majd kattintson az ennek megfelelő 'Módosítás' gombra. Végezze el a módosítást, majd kattintson a 'Rögzítés' gombra.
