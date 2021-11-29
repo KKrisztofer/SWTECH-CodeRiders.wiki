@@ -5,6 +5,13 @@
 ### Osztálydiagram
 ![](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/Osztalydiagram.png)
 ### Osztályok felsorolása
+* Vendeg
+  * id:int
+  * nev:string
+  * varos:string
+  * cim:string
+  * irrszam:string
+  * telefon:string
 ### Alrendszerek
 ***
 ## Az első alrendszer modellje
