@@ -5,13 +5,19 @@
 ### Osztálydiagram
 ![](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/Osztalydiagram.png)
 ### Osztályok felsorolása
-* Vendeg
-  * id:int
-  * nev:string
-  * varos:string
-  * cim:string
-  * irrszam:string
-  * telefon:string
+* Vendeg: A vendég osztály az összes vásárló és ügyfél adatait tartalmazza és íratja ki a felhasználó számára.
+* Rendeles: A rendelés osztály az egyes rendelések adatait tartalmazza, továbbá azok módosítását.
+* Termek: A cégnél előforduló összes termék adatait tartalmazza. A Raktar osztály leszármazottja.
+* Felhasznalo: A felhasználó tartalmazza a cégnél dolgózó emberek adatait, továbbá itt is lehet rendeléseket kezelni és fizetni.
+* Szakacs: A rendelések státusza érhető el, változtatható meg. A Felhasznalo osztály leszármazottja.
+* Futar: A rendelések kézbesítésével kapcsolatos adatokat tartalmaz. A Felhasznalo osztály leszármazottja.
+* Pincer: A vendégek rendeléseit kezeli. A Felhasznalo osztály leszármazottja.
+* Alkalmazott: A raktárt kezelésért felelős. Nyilvántartást tud lekérni. A Pincer osztály leszármazottja.
+* Tulajdonos: A tulajdonos személyt reprezentáló osztály.A Alkalmazott osztály leszármazottja.
+* Raktar: A raktározást megvalósító osztály.
+* Alapanyag: Alapanyagok egységesítése. A Raktar osztály leszármazottja.
+* TermekOsszeallitas: Megadja a menühöz tartozó termékeket.
+* AlapanyagOsszeallitas: Megadja a termékhez szükséges alapanyagokat.
 ### Alrendszerek
 ***
 ## Az első alrendszer modellje
