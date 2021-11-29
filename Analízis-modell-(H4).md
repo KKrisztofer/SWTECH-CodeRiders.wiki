@@ -3,6 +3,7 @@
 ***
 ## Kezdeti osztálydiagram
 ### Osztálydiagram
+![](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/Osztalydiagram.png)
 ### Osztályok felsorolása
 ### Alrendszerek
 ***
