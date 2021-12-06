@@ -69,37 +69,37 @@ A bal oldali menüben kattintson a 'Menük kezelése' menüpontra. A felsoroltak
 >_Megjegyzés: Ez a funkció csak a 'tulajdonos' jogosultság tulajdonában érhető el._
 ## Raktár nyilvántartás feltöltése
 A bal oldali menüben kattintson a 'Raktár kezelése' menüpontra. A felsoroltak közül keressse meg azt a terméket/alapanyagot, amelyiknek a nyilvántartott mennyiségét bővíteni szeretné, majd az annak megfelelő 'Bővítés' gombra kattintson. Írja be a mennyiséget, amivel bővíteni szeretné. Kattintson a 'Rögzítés' gombra.
->_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Raktár nyilvántartás módosítása
 A bal oldali menüben kattintson a 'Raktár kezelése' menüpontra. A felsoroltak közül keressse meg azt a terméket/alapanyagot, amelyiknek a nyilvántartott mennyiségét módosítani szeretné, majd az annak megfelelő 'Módosítás' gombra kattintson. Írja be a mennyiséget, amivel módosítani szeretné. Kattintson a 'Rögzítés' gombra.
->_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Bevásárlólista létrehozása/rögzítése
 A bal oldali menüben kattintson a 'Raktár kezelése' menüpontra, majd a 'Bevásárlólista létrehozása' gombra. A felsorolt alapanyagok és termékek közül válassza ki azokat, amelyeket vásárolni szeretne és a megfelő mezőkbe írja be a vásárolni kívánt mennyiségeket, majd kattintson a 'Rögzítés' gombra. A listáját ezentúl a 'Bevásárlólisták' menüpont alatt tudja megtekinteni. Ha a bevásárlás megtörtént, kattintson a 'Bevásárlólista jóváhagyása' gombra és a rendszer automatikusan hozzáadja a nyilvántartáshoz.
->_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Bevásárlólista módosítása
 A bal oldali menüben kattintson a 'Raktár kezelése' menüpontra, majd a 'Bevásárlólisták' gombra. A felsoroltak közül keresse meg a módosítani kívánt bevásárlólistát, majd kattintson az ennek megfelelő 'Módosítás' gombra. Végezze el a módosítást, majd kattintson a 'Rögzítés' gombra.
->_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Bevásárlólista törlése
 A bal oldali menüben kattintson a 'Raktár kezelése' menüpontra, majd a 'Bevásárlólisták' gombra. A felsoroltak közül keresse meg a törölni kívánt bevásárlólistát, majd kattintson az ennek megfelelő 'Törlés' gombra. A rendszer megerősítést kér, kattintson ismételten a 'Törlés' gombra.
->_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Rendelés rögzítése személyes átvétellel
 A bal oldali menüben kattintson a 'Rendelés felvétele' menüpontra. Jelölje meg a 'személyes' rádiógombot. A jobb oldalon látja a rendszerbe rögzített termékeket és menüket felsorolva. Felette egy keresőmezőben a termék/menü nevét begépelve, a kilistázott termékek/menük a keresésnek megfelelően módosulnak. Keresse meg a vendég által kívánt terméket/menüt és az ennek megfelelő 'kosárba' feliratú gombra kattintson. Alapértelmezetten minden kosárba helyezett elem mennyisége 1 egység. A kosárban lévő elemek mellett megjelenik egy plusz(+) és egy minusz(-) gomb. Ezek használatával tudja a mennyiséget módosítani. Amennyiben a vendég által kívánt összes termék kiválasztásra került, kattintson a 'Rendelés leadása' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Rendelés rögzítése házhozszállítással
 A bal oldali menüben kattintson a 'Rendelés felvétele' menüpontra. Jelölje meg a 'házhozszállítás' rádiógombot. Írja be a vendég nevét, telefonszámát, címét és email címét(opcionális) a megfelelő mezőbe. A vendég nevének gépelése közben megjelennek a már a rendszerbe rögzített vendégek adatai. A megfelelőt ikválasztva az űrlap automatikusan kitöltődik. A jobb oldalon látja a rendszerbe rögzített termékeket és menüket felsorolva. Felette egy keresőmezőben a termék/menü nevét begépelve, a kilistázott termékek/menük a keresésnek megfelelően módosulnak. Keresse meg a vendég által kívánt terméket/menüt és az ennek megfelelő 'kosárba' feliratú gombra kattintson. Alapértelmezetten minden kosárba helyezett elem mennyisége 1 egység. A kosárban lévő elemek mellett megjelenik egy plusz(+) és egy minusz(-) gomb. Ezek használatával tudja a mennyiséget módosítani. Amennyiben a vendég által kívánt összes termék kiválasztásra került, kattintson a 'rendelés leadása' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Rendelés módosítása
 A bal oldali menüben kattintson a 'Rendelések' menüpontra. A felsoroltak közül keresse meg a módosítani kívánt rendelést, majd kattintson az ennek megfelelő 'Módosítás' gombra. Végezze el a módosítást, majd kattintson a 'Rögzítés' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Rendelés törlése
 A bal oldali menüben kattintson a 'Rendelések' menüpontra. A felsoroltak közül keresse meg a törölni kívánt rendelést, majd kattintson az ennek megfelelő 'Törlés' gombra. A rendszer megerősítést kér, kattintson ismételten a 'Törlés' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Vendég adatainak módosítása
 A bal oldali menüben kattintson a 'Vendégek' menüpontra. A felsoroltak közül keresse meg azt a vendéget, kinek adatait módosítani szeretné, majd kattintson az ennek megfelelő 'Módosítás' gombra. Végezze el a módosítást, majd kattintson a 'Rögzítés' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Vendlg adatainak törlése
 A bal oldali menüben kattintson a 'Vendégek' menüpontra. menüpontra. A felsoroltak közül keresse meg azt a vendéget, kinek adatait törölni szeretné, majd kattintson az ennek megfelelő 'Törlés' gombra. A rendszer megerősítést kér, kattintson ismételten a 'Törlés' gombra.
->_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'alkalmazott' jogosultság tulajdonában érhető el._
+>_Megjegyzés: Ez a funkció csak a 'pincér', a 'tulajdonos' és az 'beszerző' jogosultság tulajdonában érhető el._
 ## Útvonal meghatározás
 A bal oldali menüben kattintson a 'Rendelések' menüpontra, itt látja azokat a rendeléseket, melyeket Önnek kell kiszállítani. Az 'útvonal' opcióra kattintva az applikáció átirányít a Google navigáció szolgáltatására a legoptimálisabb útvonalat kiválasztva, mely tartalmazza az összes cél címet.
 >_Megjegyzés: Ez a funkció csak a 'futár' jogosultság tulajdonában érhető el. A futár csak azokat a rendeléseket látja, amit ki kell szállítania._
