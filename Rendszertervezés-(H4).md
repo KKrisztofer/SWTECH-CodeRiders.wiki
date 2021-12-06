@@ -295,5 +295,3 @@ CREATE TABLE TermekKeszites
 ***
 ### Az adatbázis kezelővel kapcsolatot tartó osztályok
 Az adatbázissal való kapcsolatfelvételre azok az osztályok lesznek képesek, amik adatokat is kezelnek. Erre a feladatra nem dedikálunk külön osztályokat. Minden osztálynak külön része felelős az adatbázisból való adatok lekérdezése, illetve feltöltése.
-***
-## A funkcionális modell kiegészítése
