@@ -17,7 +17,7 @@ A keretrendszerünkbe implementáljuk a raktár nyilvántartás funkciót. A rak
 ***
 ## A rendszer funkciói:
 
-A rendszeren belül különböző jogosultsági szintek vannak és mindenki a saját jogosultságának megfelelő funkciókat éri el. Vannak előre definiált jogosultsági szintek, azonban a vendéglátóipari egység tulajdonosa(a rendszerünk előfizetője) képes több rangot létrehozni, illetve a meglévők jogosultságainak módosítására. Az előre definiált jogosultsági szintek a következők: Tulajdonos, Alkalmazott, Szakács, Futár.
+A rendszeren belül különböző jogosultsági szintek vannak és mindenki a saját jogosultságának megfelelő funkciókat éri el. Vannak előre definiált jogosultsági szintek, azonban a vendéglátóipari egység tulajdonosa(a rendszerünk előfizetője) képes több rangot létrehozni, illetve a meglévők jogosultságainak módosítására. Az előre definiált jogosultsági szintek a következők: Tulajdonos, Beszerző, Szakács, Futár.
 A tulajdonos az összes funkcióhoz hozzáfér. A többi jogosultsági szinttel rendelkező alkalmazottak a munkájuk megfelelő elvégzését szolgáló funkciókat érik el. A következőkben részletezzük a funkciókat, a végén zárójelben jelezve, hogy alapértelmezetten melyik szint fér hozzá.
 
 ### Áruk rögzítése(étlap, itallap):
@@ -35,7 +35,6 @@ A rendelés leadását a vendégek általában három féle módon tehetik meg. 
 Amennyiben ez személyesen történik, kétféle rögzítés jöhet szóba, az alkalmazott által a pult mögött az asztali alkalmazásunkon keresztül, vagy rögzítheti a rendelést a pincér egy tablet vagy telefon segítségével a mobil applikációnkon keresztül. Az asztali és mobilapplikáció rendelésfelvétel funkciója teljes mértékben megegyezik. A „Rendelésfelvétel” menüpont alapértelmezetten személyes rendelésre van beállítva, szóval csak a vendég által igényelt termékeket kell áthelyezni a „kosár” listába. A termékekre szövegesen is rá lehet keresni. A kosárban lévő termékek mellett megjelenik egy plusz(+) és egy mínusz(-) gomb is, amivel a mennyiséget lehet változtatni. A saját termékek mellett a kosárban megjelenik egy „módosítás” gomb is, amivel az összetevőket lehet eltávolítani. Erre azért van szükség, hogy a raktár mögött álló rendszer akkor is jól számoljon, ha a vendégnek különleges kívánságai vannak a rendelt termék irányába. A rendszer automatikusan számolja a végösszeget. A fizetés menüpontra kattintva a rendszer megkérdezi a fizetés módját. Készpénzes fizetés esetén meg kell adni hogy mennyit fizetett a vendég, alkalmazásunk dinamikusan a beírás pillanatában jelzi az alkalmazott számára a visszajáró összegét. Fizetés után automatikusan nyomtat blokkot.
 
 A telefonhíváson keresztüli rendelés nem sokban tér el a személyes rendeléstől. A rendelésfelvétel elején egy jelölőnégyzetben jelzi a rendszernek az alkalmazott, hogy egy házhozszállítást igénylő rendelést fog rögzíteni. Ekkor az űrlap kiegészül és a rendszer kérni fogja még a vendég nevét, címét, telefonszámát. Ha a vendég rendelt már korábban, elég egy keresőmezőben a nevére rákeresni és az alkalmazás beilleszt minden adatot a megfelelő helyre. Ekkor ajánlott a cím visszamondása, a megfelelő személy validálása érdekében. A rendelés rögzítése előtt a rendszer számol egy várható szállítási időt a futárok és szakácsok statisztikai adatait felhasználva.
-(Tulajdonos, Alkalmazott)
 
 Online felületen a weboldalon is ugyanígy történik a rendelés, csak egy kicsit más a felület. Illetve az online felületen lehetőség van bankkártyás fizetésre. A rendszer itt is tájékoztat a várható szállítási időről a rendelés leadása előtt.
 
@@ -106,7 +105,7 @@ A keretrendszert úgy tervezzük és alakítjük ki, hogy a mi, és a rendelő s
 Olyan regisztrált felhasználó, akinek még nem osztottak ki semmilyen jogosultságot, azonban a saját profiljának alapvető funkcióit(profilbeállítások) eléri és a vendéglátóipari egység nyilvános információinak megtekintésére jogosult.
 ## Pincér (aktor)
 Mindenre jogosult, amire a felhsználó. Ezen felül tud rendelést rögzíteni és fizetést kezdeményezni.
-## Alkalmazott (aktor)
+## Beszerző (aktor)
 A pincér aktorból származtatva, tehát mindenre jogosult, amire a pincér és tudja a raktár nyilvántartást módosítani.
 ## Tulajdonos (aktor)
 A vendéglátóipari egység tulajdonosa kapja ennek az aktornak megfelelő jogosultságot. A legnagyobb kiterjedéssel rendelkező jogosultság a használók között. Mindenre jogosult. Új felhasználó regisztrálására is csak a Tulajdonos képes.
