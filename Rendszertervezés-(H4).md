@@ -1,8 +1,6 @@
 # Rendszertervezés
 ## Bevezetés
 ***
-## Felhasználói felület
-***
 ## Adatmodellek
 ### Adatbázis kezelő kiválasztása
 ### Szemantikai adatmodell
