@@ -3,7 +3,8 @@
 ***
 ## Kezdeti osztálydiagram
 ### Osztálydiagram
-[](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/NewOsztalydiagram.png)
+![](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/NewOsztalydiagram.png)
+[Megnyitás új lapon](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/NewOsztalydiagram.png)
 ### Osztályok felsorolása
 * Vendeg: A vendég osztály az összes vásárló és ügyfél adatait tartalmazza és íratja ki a felhasználó számára.
 * Rendeles: A rendelés osztály az egyes rendelések adatait tartalmazza, továbbá azok módosítását.
