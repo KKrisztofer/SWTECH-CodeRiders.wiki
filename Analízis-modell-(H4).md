@@ -1,5 +1,4 @@
 # Analízis modell
-## Bevezetés
 ***
 ## Kezdeti osztálydiagram
 ### Osztálydiagram
