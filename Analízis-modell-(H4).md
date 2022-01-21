@@ -6,19 +6,18 @@
 ![](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/NewOsztalydiagram2.png)
 [Megnyitás új lapon](https://github.com/KKrisztofer/SWTECH-CodeRiders/blob/main/NewOsztalydiagram2.png)
 ### Osztályok felsorolása
-* Vendeg: A vendég osztály az összes vásárló és ügyfél adatait tartalmazza és íratja ki a felhasználó számára.
-* Rendeles: A rendelés osztály az egyes rendelések adatait tartalmazza, továbbá azok módosítását.
-* Termek: A cégnél előforduló összes termék adatait tartalmazza. A Raktar osztály leszármazottja.
-* Felhasznalo: A felhasználó tartalmazza a cégnél dolgózó emberek adatait, továbbá itt is lehet rendeléseket kezelni és fizetni.
-* Szakacs: A rendelések státusza érhető el, változtatható meg. A Felhasznalo osztály leszármazottja.
-* Futar: A rendelések kézbesítésével kapcsolatos adatokat tartalmaz. A Felhasznalo osztály leszármazottja.
-* Pincer: A vendégek rendeléseit kezeli. A Felhasznalo osztály leszármazottja.
-* Alkalmazott: A raktárt kezelésért felelős. Nyilvántartást tud lekérni. A Pincer osztály leszármazottja.
-* Tulajdonos: A tulajdonos személyt reprezentáló osztály.A Alkalmazott osztály leszármazottja.
-* Raktar: A raktározást megvalósító osztály.
-* Alapanyag: Alapanyagok egységesítése. A Raktar osztály leszármazottja.
-* TermekOsszeallitas: Megadja a menühöz tartozó termékeket.
-* AlapanyagOsszeallitas: Megadja a termékhez szükséges alapanyagokat.
+* MainMenu : a megjelenítésért felelős
+* LoadingSreen : betöltési képernyő, a main menu leszármaztatottja
+* LoginSreen : bejelentkezés panel, a loading screen leszármaztatottja
+* Order : feladata a rendelés, a main menu leszármaztatottja
+* NewOrder : új rendelő felvétele, az order leszármaztatottja
+* RegisteredOrder  a regisztrált rendelők tárolása, az order leszármaztatottja
+* Ingredient : alapanyag hozzáadása, a main menu leszármaztatottja
+* Product : termék hozzáadása, a main menu leszármaztatottja
+* Menu : menu kiválasztása, a main menu leszármaztatottja
+* ReadXML : beolvassa a fájlokat,amit majd később a program meghív
+* Termékek,rendelések,vendegek,felhasználók,alapanyagraktár,menük, adatok, maindata,readrealXML,alapanyaok : Az adatbázis feldolgozásának részei, ReadXML-nek a leszármaztatottjai
+
 ### Alrendszerek
 ***
 ## Az első alrendszer modellje
