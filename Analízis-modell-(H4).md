@@ -11,7 +11,7 @@
 * LoginSreen : bejelentkezés panel, a loading screen leszármaztatottja
 * Order : feladata a rendelés, a main menu leszármaztatottja
 * NewOrder : új rendelő felvétele, az order leszármaztatottja
-* RegisteredOrder  a regisztrált rendelők tárolása, az order leszármaztatottja
+* RegisteredOrder : a regisztrált rendelők tárolása, az order leszármaztatottja
 * Ingredient : alapanyag hozzáadása, a main menu leszármaztatottja
 * Product : termék hozzáadása, a main menu leszármaztatottja
 * Menu : menu kiválasztása, a main menu leszármaztatottja
