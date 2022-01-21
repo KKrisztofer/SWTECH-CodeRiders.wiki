@@ -17,18 +17,3 @@
 * Menu : menu kiválasztása, a main menu leszármaztatottja
 * ReadXML : beolvassa a fájlokat,amit majd később a program meghív
 * Termékek,rendelések,vendegek,felhasználók,alapanyagraktár,menük, adatok, maindata,readrealXML,alapanyaok : Az adatbázis feldolgozásának részei, ReadXML-nek a leszármaztatottjai
-
-### Alrendszerek
-***
-## Az első alrendszer modellje
-### Statikus modell
-### Kapcsolatok pontosítása
-### Attribútumok azonosítása
-### Bázisosztályok keresése
-### Dinamikus modell
-### Funkcionális modell
-### Operációk azonosítása
-### Az analízis modell osztálydiagramja
-### Az analízis modell osztályainak listája
-***
-## Mellékletek
