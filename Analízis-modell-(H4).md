@@ -17,3 +17,10 @@
 * Menu : menu kiválasztása, a main menu leszármaztatottja
 * ReadXML : beolvassa a fájlokat,amit majd később a program meghív
 * Termékek,rendelések,vendegek,felhasználók,alapanyagraktár,menük, adatok, maindata,readrealXML,alapanyaok : Az adatbázis feldolgozásának részei, ReadXML-nek a leszármaztatottjai
+### Szekvenciadiagram
+#### Bejelentkezés
+![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/sd_bejelentkezes.png)
+[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/sd_bejelentkezes.png)
+#### Rendelés leadás
+![](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/sd_rendelesleadasv3.png)
+[Megnyitás új lapon](https://raw.githubusercontent.com/KKrisztofer/SWTECH-CodeRiders/main/sd_rendelesleadasv3.png)
